@@ -140,3 +140,12 @@ ddz --mute
 - **如何卸载？**
   - macOS / Linux：`rm -f ~/.local/bin/ddz`
   - Windows：删除 `%LOCALAPPDATA%\ddz` 目录即可。
+
+---
+
+## 许可协议 (License)
+
+- **游戏本体与预编译程序（Releases 中的 `ddz` / `ddz.exe`）**：版权归 `tui-game` 所有，保留所有权利（All Rights Reserved）。仅供个人免费、非商业使用，未经书面授权禁止商用、再分发或逆向工程。
+- **安装脚本（`install.sh`、`install.ps1`）**：基于 **MIT License** 开源，可自由查阅、修改与使用。
+
+详见 [LICENSE](./LICENSE)。
